@@ -29,6 +29,8 @@ function C.LoadDB()
   if profile then for k,v in pairs(defaults) do if type(profile[k])==type(v) then p[k]=clone({v=profile[k]}).v end end end
   old.forever=p
  end
+ -- local change: always list the target, as in the 1.12 version. Set once; the options still change it.
+ if not p.asbefore then p.asbefore=true; p.filterincombat=true; p.filterhostile=false; p.alwaysshowcurrenttarget=true end
  for k,v in pairs(defaults) do if type(p[k])~=type(v) then p[k]=type(v)=="table" and clone(v) or v end end
  for k,r in pairs(limits) do p[k]=clamp(p[k],r[1],r[2]); if k~="scale" then p[k]=math.floor(p[k]+.5) end end
  local anchors={CENTER=true,TOP=true,BOTTOM=true,LEFT=true,RIGHT=true,TOPLEFT=true,TOPRIGHT=true,BOTTOMLEFT=true,BOTTOMRIGHT=true}
@@ -71,7 +73,8 @@ local function eligible(unit,force)
  end
  if force then return true end
  if p.filterraidmark and not isTrue(GetRaidTargetIndex(unit)) then return false end
- if p.filterincombat and not isTrue(UnitAffectingCombat(unit)) then return false end
+ -- local change, as in the 1.12 version: the combat filter only applies while you are fighting yourself
+ if p.filterincombat and isTrue(UnitAffectingCombat("player")) and not isTrue(UnitAffectingCombat(unit)) then return false end
  return true
 end
 C.eligible=eligible
@@ -229,7 +232,7 @@ function C.Refresh()
  if C.lastW~=rw or C.lastH~=rh or C.lastBW~=bw or C.lastBH~=bh then
   C.body:SetSize(bw,bh); C.root:SetSize(rw,rh); C.lastW,C.lastH,C.lastBW,C.lastBH=rw,rh,bw,bh
  end
- C.empty:SetShown(n==0); C.empty:SetText(C.auraError and "Aura API unavailable: /cursive status" or "No visible enemies")
+ C.empty:SetShown(n==0 and (C.auraError~=nil or not p.locked and not p.clickthrough)); C.empty:SetText(C.auraError and "Aura API unavailable: /cursive status" or "No visible enemies")
  C.root:Show()
 end
 function C.Apply()
