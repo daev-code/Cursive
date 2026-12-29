@@ -2,7 +2,8 @@
 ## Title: Cursive
 ## Notes: Multi-unit curse and debuff tracker for WoW Forever
 ## Author: Pepopo, Wayoff333, OEVG; Forever adaptation
-## Version: 1.6.1-forever-alpha1
+## Version: 1.6.1-forever-alpha1-mod.1
+## X-Website: https://github.com/daev-code/Cursive
 ## SavedVariablesPerCharacter: CursiveDB
 ## AllowLoadGameType: camelot
 ## OptionalDeps: Blizzard_AuraContainer

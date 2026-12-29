@@ -1,7 +1,7 @@
 -- Cursive Forever adaptation of the 1.6 OEVG fork. No legacy client hooks.
 local addon, C = ...
 _G.Cursive = C
-C.version = "1.6.1-forever-alpha1"
+C.version = "1.6.1-forever-alpha1-mod.1"
 local defaults = {enabled=true, anchor="CENTER", x=-240, y=120, scale=1, showtitle=true,
  showbackdrop=false, clickthrough=false, showtargetindicator=true, showraidicons=true,
  showhealthbar=true, showunitname=true, showelitedragon=false, modernhealth=false,

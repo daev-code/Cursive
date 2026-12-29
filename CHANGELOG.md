@@ -1,3 +1,10 @@
+## [1.6.1-forever-alpha1-mod.1] - 2026-12-30
+
+Changes from Cursive 1.6.1-forever-alpha1:
+
+- Lists nearby enemies as the 1.12 version did: the target always, and only those in combat while you're fighting yourself.
+- The "no visible enemies" text only shows while the window can be moved.
+
 # Cursive 1.6.1-forever-alpha1
 
 Target: WoW Forever 1.60.1 (Interface 16001, camelot). This is an independent native adaptation of the uploaded Cursive 1.6 OEVG fork, not the similarly named third-party Cursive Forever project.

@@ -11,7 +11,7 @@ function UnitIsUnit(a,b) return a==b end function GetRaidTargetIndex() end
 function CreateFrame() return setmetatable({},{__index=function() return function() end end}) end
 ''')
 L.execute((T/'saved/Cursive.lua').read_text(encoding='utf-8')); C=L.eval('{}')
-L.eval('function(s,c) assert(loadstring(s))("Cursive",c) end')((T.parent/'Cursive/Forever.lua').read_text(encoding='utf-8'),C)
+L.eval('function(s,c) assert(loadstring(s))("Cursive",c) end')((T.parent/'Forever.lua').read_text(encoding='utf-8'),C)
 C.LoadDB()
 for i in range(1,6): C.plates['nameplate%d'%i]=True
 get=lambda: list(C.candidates().values())
