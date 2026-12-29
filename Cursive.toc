@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: Cursive
+## Notes: Multi-unit curse and debuff tracker for WoW Forever
+## Author: Pepopo, Wayoff333, OEVG; Forever adaptation
+## Version: 1.6.1-forever-alpha1
+## SavedVariablesPerCharacter: CursiveDB
+## AllowLoadGameType: camelot
+## OptionalDeps: Blizzard_AuraContainer
+Forever.lua
+Options.lua
