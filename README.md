@@ -13,7 +13,8 @@ Not related to the separate project named Cursive Forever.
 | Authors | Pepopo, Wayoff333 and OEVG, Forever version published by Microchip |
 | Licence | MIT, see `LICENSE` |
 
-This isn't the authors' version. Please report problems with it here, not to them.
+This isn't the authors' version but, at least for now, a quick fix of it. The authors aren't responsible for our
+changes. To contribute, please go to the original: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## What we changed
 
