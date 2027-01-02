@@ -8,7 +8,7 @@ Not related to the separate project named Cursive Forever.
 
 | | |
 |---|---|
-| Copy of | https://octowow.st/git/Microchip/Cursive |
+| Based on | https://octowow.st/git/Microchip/Cursive |
 | Started from | commit [`5b73c73c23`](https://octowow.st/git/Microchip/Cursive/commit/5b73c73c236194136f8192bf57d932a70197fa51), version 1.6.1-forever-alpha1 |
 | Authors | Pepopo, Wayoff333 and OEVG, Forever version published by Microchip |
 | Licence | MIT, see `LICENSE` |
